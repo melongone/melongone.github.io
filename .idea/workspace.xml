@@ -3,7 +3,9 @@
   <component name="ChangeListManager">
     <list default="true" id="ed1626d9-c20e-482e-af15-0ec3a63ea8dd" name="Default" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/nickname.html" beforeDir="false" afterPath="$PROJECT_DIR$/nickname.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CV.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/CV.pdf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/CV_umass.pdf" beforeDir="false" afterPath="$PROJECT_DIR$/CV_umass.pdf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -261,7 +263,8 @@
       <workItem from="1789016245901" duration="515000" />
       <workItem from="1789596268734" duration="11359000" />
       <workItem from="1793590478285" duration="435000" />
-      <workItem from="1793590934847" duration="99000" />
+      <workItem from="1793590934847" duration="2893000" />
+      <workItem from="1796800217957" duration="71000" />
     </task>
     <servers />
   </component>
